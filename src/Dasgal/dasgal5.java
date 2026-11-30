@@ -1,33 +1,44 @@
 package Dasgal;
 
-import java.util.Scanner;
+class Rectangle {
 
-class Rectangle
-{
-	int width;
-	int height;
+    double width;
+    double height;
+
+    double talbai() {
+        return width * height;
+    }
+
+    double perimeter() {
+        return 2 * (width + height);
+    }
 }
 
 public class dasgal5 {
-	public static void main(String[] args) {
-		Scanner sc = new Scanner(System.in);
-		Rectangle r1 = new Rectangle(4,5);
-		Rectangle r2 = new Rectangle(3,8);
-	
-		
-		System.out.print("1-r:  ");
-		int r1width = sc.hasnextInt();
-		int r2height= sc.nextInt();
-		
-		System.out.print("2-r:  ");
-		int r1width  = sc.hasnextInt();
-		int r2height  = sc.nextInt();
-		
-		
-		
-		
-		
-		
-	}
+    public static void main(String[] args) {
 
+        Rectangle r1 = new Rectangle();
+        r1.width = 4;
+        r1.height = 5;
+
+        Rectangle r2 = new Rectangle();
+        r2.width = 3;
+        r2.height = 8;
+
+        double s1 = r1.talbai();
+        double s2 = r2.talbai();
+
+        double p1 = r1.perimeter();
+        double p2 = r2.perimeter();
+
+
+        System.out.print("1-r: " + r1.width + " " + r1.height);
+        System.out.println(" 2-r: " + r2.width + " " + r2.height);
+        System.out.println("Talbai: " + s1 + ", " + s2);
+        System.out.println("Perimeter: " + p1 + ", " + p2);
+
+        double maxTalbai= Math.max(s1, s2);
+
+        System.out.println("Ih talbai: " + maxTalbai);
+    }
 }
