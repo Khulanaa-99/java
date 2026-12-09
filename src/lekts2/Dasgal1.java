@@ -1,4 +1,4 @@
-package Hello;
+package lekts2;
 
 import java.util.Scanner;
 

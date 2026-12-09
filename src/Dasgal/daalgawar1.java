@@ -1,8 +1,8 @@
-package Hello;
+package Dasgal;
 
 import java.util.Scanner;
 
-public class Lesson1 {
+public class daalgawar1 {
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
